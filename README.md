@@ -244,3 +244,7 @@ This project focuses on secure and reliable event management by implementing:
 - A public HTTPS webhook is required for end-to-end payment confirmation.
   Apple Pay availability also depends on Mollie merchant activation and
   shopper/device eligibility.
+
+## Repository
+
+This EventHive project is maintained in `chohanreddy/paymentgateway`.
